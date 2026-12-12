@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-autocropfaces-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-AutoCropFaces with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-autocropfaces-offline"
+Upstream = "https://github.com/liusida/ComfyUI-AutoCropFaces"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-AutoCropFaces (Offline)"
+Icon = ""
